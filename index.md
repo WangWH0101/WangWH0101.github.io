@@ -445,10 +445,9 @@ title: Weihan Wang
   <div class="ww-card">
     <div class="ww-work-head">
       <div>
-        <h3>Chongqing Changan Industry (Group) Co., Ltd</h3>
+        <h3>Chongqing XXXX</h3>
         <div class="ww-meta">Engineer · 2023/04 — Present</div>
       </div>
-      <img class="ww-work-logo" src="/Pics/MyWork/15.png" alt="Company Logo">
     </div>
     <ul class="ww-duty">
       <li>Software and hardware architecture design for autonomous vehicles</li>
